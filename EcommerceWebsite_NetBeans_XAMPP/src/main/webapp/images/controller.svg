@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="wireless gaming controller">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#eef3ff"/><stop offset="1" stop-color="#d7e5ff"/></linearGradient><linearGradient id="body" x2="0" y2="1"><stop stop-color="#39445e"/><stop offset="1" stop-color="#171e31"/></linearGradient></defs>
+<rect width="640" height="480" rx="28" fill="url(#bg)"/><ellipse cx="320" cy="365" rx="190" ry="34" fill="#263b66" opacity=".12"/>
+<path d="M150 197c10-63 48-86 101-75l69 15 69-15c53-11 91 12 101 75l23 119c7 38-33 61-60 34l-68-66H255l-68 66c-27 27-67 4-60-34z" fill="url(#body)"/>
+<path d="M196 224h81v23h-81zM225 195h23v81h-23z" fill="#dce7ff"/><circle cx="390" cy="212" r="13" fill="#ff617d"/><circle cx="424" cy="239" r="13" fill="#ffcf58"/><circle cx="357" cy="239" r="13" fill="#44d3c5"/><circle cx="390" cy="266" r="13" fill="#8f7cff"/>
+<circle cx="306" cy="212" r="18" fill="#252d41"/><circle cx="306" cy="212" r="8" fill="#7987a8"/><circle cx="334" cy="268" r="18" fill="#252d41"/><circle cx="334" cy="268" r="8" fill="#7987a8"/>
+<text x="320" y="420" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#26334f">WIRELESS • PRO</text></svg>

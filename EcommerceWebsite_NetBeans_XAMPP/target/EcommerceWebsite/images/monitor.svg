@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="4K gaming monitor">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e7efff"/><stop offset="1" stop-color="#d4defa"/></linearGradient><linearGradient id="screen" x2="1" y2="1"><stop stop-color="#15234f"/><stop offset=".55" stop-color="#5542bc"/><stop offset="1" stop-color="#17b7c4"/></linearGradient></defs>
+<rect width="640" height="480" rx="28" fill="url(#bg)"/><circle cx="510" cy="90" r="44" fill="#fff" opacity=".45"/>
+<rect x="112" y="82" width="416" height="278" rx="18" fill="#20283b"/><rect x="126" y="96" width="388" height="249" rx="10" fill="url(#screen)"/>
+<path d="M126 294c65-70 112-43 166-103 68-76 133-34 222-84v238H126z" fill="#28d5c5" opacity=".56"/><path d="M265 362h110l19 55H246z" fill="#303b56"/><rect x="218" y="414" width="204" height="17" rx="8" fill="#20283b"/>
+<text x="320" y="456" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#26334f">4K • 144 Hz</text></svg>

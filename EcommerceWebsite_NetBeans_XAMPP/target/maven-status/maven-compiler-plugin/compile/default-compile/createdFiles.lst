@@ -1,0 +1,7 @@
+com\ecommerce\dao\ProductDAO.class
+com\ecommerce\controller\LoginServlet.class
+com\ecommerce\model\Product.class
+com\ecommerce\util\DBConnection.class
+com\ecommerce\controller\LogoutServlet.class
+com\ecommerce\controller\ProductServlet.class
+com\ecommerce\controller\RegisterServlet.class
